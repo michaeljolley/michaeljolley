@@ -16,11 +16,11 @@ Here's a few of my recent ramblings:
 
 ## 📝 Recent Blog Posts
 
+[Taming App Settings in .NET with the Options Pattern](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;taming-app-settings-in-net-with-the-options-pattern&#x2F;)
+
 [Less Prose, More Signal: a C# Guide to Honest Logs](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;less-prose-more-signal-a-c-guide-to-honest-logs&#x2F;)
 
 [Stop sprinkling async on everything in ASP.NET Core](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;stop-sprinkling-async-on-everything-in-aspnet-core&#x2F;)
-
-[Yield return vs return in C#: when to stream and when to deliver](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;yield-return-vs-return-in-c-when-to-stream-and-when-to-deliver&#x2F;)
 
 ## 📺 Recent YouTube Videos
 
@@ -51,8 +51,8 @@ Here's a few of my recent ramblings:
 <table>
   <tr>
     <td>
-      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/PlumpUnusualToothRuleFive" target="_blank">
-        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fa387cf0-47b9-4a6c-b8b0-d3388ffc2813/landscape/thumb/thumb-0000000000-480x272.jpg" alt="say docker three times"/>
+      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/SplendidSuaveFoxMcaT-Jtgey6awk0ERFl2l" target="_blank">
+        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2651397f-8e56-4df8-8682-5d9baaef8097/landscape/thumb/thumb-0000000000-480x272.jpg" alt="New PowerToys contributor!"/>
       </a>
     </td>
     <td>
@@ -61,8 +61,8 @@ Here's a few of my recent ramblings:
       </a>
     </td>
     <td>
-      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/HardEnticingDinosaurPanicBasket" target="_blank">
-        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/49a2662a-22e8-463c-85da-e7d670e160c1/landscape/thumb/thumb-0000000000-480x272.jpg" alt="BBB Business Advice"/>
+      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/SteamyCorrectSoybeanAMPEnergyCherry" target="_blank">
+        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c8d7d103-da78-4132-8919-1021f45ea5aa/landscape/thumb/thumb-0000000000-480x272.jpg" alt="It&#39;s like we don&#39;t even talk anymore"/>
       </a>
     </td>
   </tr>
