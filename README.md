@@ -16,11 +16,11 @@ Here's a few of my recent ramblings:
 
 ## 📝 Recent Blog Posts
 
+[Field Unlocked in C# 14: Property Logic Without the Boilerplate](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;field-unlocked-in-c-14-property-logic-without-the-boilerplate&#x2F;)
+
 [Taming App Settings in .NET with the Options Pattern](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;taming-app-settings-in-net-with-the-options-pattern&#x2F;)
 
 [Less Prose, More Signal: a C# Guide to Honest Logs](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;less-prose-more-signal-a-c-guide-to-honest-logs&#x2F;)
-
-[Stop sprinkling async on everything in ASP.NET Core](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;stop-sprinkling-async-on-everything-in-aspnet-core&#x2F;)
 
 ## 📺 Recent YouTube Videos
 
@@ -51,18 +51,18 @@ Here's a few of my recent ramblings:
 <table>
   <tr>
     <td>
-      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/VibrantMoldySalsifyVoteNay" target="_blank">
-        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c91a8830-bac1-4545-9642-d02dd5dc6e2a/landscape/thumb/thumb-0000000000-480x272.jpg" alt="Let&#39;s play with VueJS 3 today |  !help !theme !giving"/>
-      </a>
-    </td>
-    <td>
       <a href="https://www.twitch.tv/baldbeardedbuilder/clip/BoldRacyTubersTakeNRG" target="_blank">
         <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bdf0fa2a-ba4e-4c10-a340-e8b6bdfb52b9/landscape/thumb/thumb-0000000000-480x272.jpg" alt="Putting that on my LinkedIn"/>
       </a>
     </td>
     <td>
-      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/CooperativeFairSharkKreygasm" target="_blank">
-        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b7da230e-55bb-45b3-8d1a-8fc02fafcffb/landscape/thumb/thumb-0000000000-480x272.jpg" alt="Fart Candle best candle"/>
+      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/DaintyBlightedRavenVoteNay" target="_blank">
+        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e8d31137-b819-49ad-b535-a9c1d69dd624/landscape/thumb/thumb-0000000000-480x272.jpg" alt="Salma needs an intervention"/>
+      </a>
+    </td>
+    <td>
+      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/ZealousEncouragingLouseEleGiggle" target="_blank">
+        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a83b9fb0-cffd-46b8-b8d5-2f0294c15c1f/landscape/thumb/thumb-0000000000-480x272.jpg" alt="blazor week wins poll"/>
       </a>
     </td>
   </tr>
