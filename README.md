@@ -16,11 +16,11 @@ Here's a few of my recent ramblings:
 
 ## 📝 Recent Blog Posts
 
-[Field Unlocked in C# 14: Property Logic Without the Boilerplate](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;field-unlocked-in-c-14-property-logic-without-the-boilerplate&#x2F;)
+[Minimal CQRS for .NET: Small Interfaces, Big Clarity](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;blog&#x2F;minimal-cqrs-for-net-small-interfaces-big-clarity&#x2F;)
 
-[Taming App Settings in .NET with the Options Pattern](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;taming-app-settings-in-net-with-the-options-pattern&#x2F;)
+[Field Unlocked in C# 14: Property Logic Without the Boilerplate](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;blog&#x2F;field-unlocked-in-c-14-property-logic-without-the-boilerplate&#x2F;)
 
-[Less Prose, More Signal: a C# Guide to Honest Logs](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;csharp&#x2F;less-prose-more-signal-a-c-guide-to-honest-logs&#x2F;)
+[Taming App Settings in .NET with the Options Pattern](https:&#x2F;&#x2F;baldbeardedbuilder.com&#x2F;blog&#x2F;taming-app-settings-in-net-with-the-options-pattern&#x2F;)
 
 ## 📺 Recent YouTube Videos
 
@@ -51,18 +51,18 @@ Here's a few of my recent ramblings:
 <table>
   <tr>
     <td>
-      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/SassyLightHamburgerHeyGuys" target="_blank">
-        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11641540-eda4-42db-995a-f7e10baef592/landscape/thumb/thumb-0000000000-480x272.jpg" alt="delete word"/>
+      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/ManlyConcernedSnoodSoonerLater-eE40IN4Pua1yrx1e" target="_blank">
+        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/800852fb-9e81-483d-a957-8fc17a88dc1c/landscape/thumb/thumb-0000000000-480x272.jpg" alt="Have you ever been lost in the gaze of BBB?"/>
       </a>
     </td>
     <td>
-      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/ZealousEncouragingLouseEleGiggle" target="_blank">
-        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a83b9fb0-cffd-46b8-b8d5-2f0294c15c1f/landscape/thumb/thumb-0000000000-480x272.jpg" alt="blazor week wins poll"/>
+      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/TiredComfortableMeatloafSuperVinlin" target="_blank">
+        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3a9431dd-6526-43c5-9bce-348848675d0b/landscape/thumb/thumb-0000000000-480x272.jpg" alt="Attention: don&#39;t trust mods when testing SFX levels"/>
       </a>
     </td>
     <td>
-      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/AmusedWrongCodBigBrother" target="_blank">
-        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cf963092-e5a4-4b3d-920a-1c5274909e6c/landscape/thumb/thumb-0000000000-480x272.jpg" alt="At least it got the smiley face correct!"/>
+      <a href="https://www.twitch.tv/baldbeardedbuilder/clip/CredulousAdventurousLyrebirdSeemsGood" target="_blank">
+        <img src="https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d59b9841-6697-4f61-8d83-ce79371d9927/landscape/thumb/thumb-0000000000-480x272.jpg" alt="Salma is heartless"/>
       </a>
     </td>
   </tr>
